@@ -11,7 +11,7 @@ export default function Method() {
   return (
     <section
       data-anno="<section .paper> · the same tokens, redefined as ink on paper"
-      className="paper relative px-page pt-[clamp(30px,6vh,80px)] pb-[clamp(90px,14vh,160px)]"
+      className="paper grain relative px-page pt-[clamp(30px,6vh,80px)] pb-[clamp(90px,14vh,160px)]"
     >
       <div className="relative grid items-end gap-10 min-[900px]:grid-cols-[1.1fr_0.9fr]">
         <Reveal>

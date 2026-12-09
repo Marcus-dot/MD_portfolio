@@ -45,7 +45,7 @@ export default function PaperEdge({ from, to, seed = 0 }: { from: string; to: st
   const d: MotionValue<string> = useTransform(p, (v) => edge(v, seed, !!reduce));
   const shadowY = useTransform(p, [0, 1], reduce ? [-6, -6] : [-18, -4]);
   return (
-    <div ref={ref} aria-hidden className="relative -my-px" style={{ background: from }}>
+    <div ref={ref} aria-hidden className="grain relative -my-px" style={{ background: from, "--grain-inset": "1px 0" } as React.CSSProperties}>
       <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className="block h-[clamp(90px,12vw,200px)] w-full overflow-visible">
         <defs>
           <filter id={`soft-${seed}`} x="-5%" y="-40%" width="110%" height="180%">
