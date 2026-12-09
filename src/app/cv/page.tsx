@@ -116,7 +116,7 @@ export default function CvPage() {
               />
               <SectionHead n="01" title="Profile" />
               <Reveal>
-                <p className="m-0 max-w-[820px] text-[clamp(17px,1.9vw,21px)] leading-[1.7] text-text">
+                <p className="initial m-0 max-w-[820px] text-[clamp(17px,1.9vw,21px)] leading-[1.7] text-text">
                   {SUMMARY}
                 </p>
               </Reveal>

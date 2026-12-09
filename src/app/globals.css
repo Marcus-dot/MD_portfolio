@@ -683,3 +683,14 @@ html.lenis body {
     stroke-dashoffset: 0;
   }
 }
+
+/* A carved initial: the first letter of an opening paragraph set large in
+   the serif, in the accent, the way old books open a chapter */
+.initial::first-letter {
+  float: left;
+  margin: 0.04em 0.1em 0 0;
+  font-family: var(--font-instrument-serif), serif;
+  font-size: 4.4em;
+  line-height: 0.78;
+  color: var(--accent);
+}

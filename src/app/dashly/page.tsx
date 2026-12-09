@@ -109,7 +109,7 @@ export default function DashlyRoom() {
             lines={["This room uses Dashly's own purple,", "#6E3482, and its display font, Syne,", "lifted straight from the app's globals.css."]}
             refs={[4]}
           />
-          <p className="relative z-[1] mt-10 mb-0 max-w-[640px] text-[clamp(16px,1.6vw,18.5px)] leading-[1.75] text-dim">
+          <p className="initial relative z-[1] mt-10 mb-0 max-w-[640px] text-[clamp(16px,1.6vw,18.5px)] leading-[1.75] text-dim">
             {story.case.intro}
           </p>
           <a

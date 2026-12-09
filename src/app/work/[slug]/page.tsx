@@ -88,7 +88,7 @@ export default async function CaseOutline({
           </span>
         </div>
 
-        <p className="mt-10 text-[clamp(17px,2vw,21px)] leading-[1.7] text-text">
+        <p className="initial mt-10 text-[clamp(17px,2vw,21px)] leading-[1.7] text-text">
           {story.case.intro}
         </p>
 

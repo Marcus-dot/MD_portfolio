@@ -128,7 +128,7 @@ export default function Credits() {
         <h1 className="mt-5 mb-0 text-[clamp(48px,9vw,120px)] font-semibold leading-[0.92] tracking-[-0.05em] uppercase">
           Credits<span className="text-accent">.</span>
         </h1>
-        <p className="mt-8 mb-0 max-w-[560px] text-[16.5px] leading-[1.7] text-dim">
+        <p className="initial mt-8 mb-0 max-w-[560px] text-[16.5px] leading-[1.7] text-dim">
           Who and what this site is built on, what it keeps about you, and who may reuse what.
           Each statue&apos;s caption repeats its source where it hangs, and the Marcus Aurelius
           scan carries its credit everywhere it appears, as its licence asks.

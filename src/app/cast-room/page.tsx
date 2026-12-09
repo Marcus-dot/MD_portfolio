@@ -55,7 +55,7 @@ export default function CastRoom() {
             <br />
             Room<span className="text-accent">.</span>
           </h1>
-          <p className="mt-8 mb-0 max-w-[560px] text-[clamp(16px,1.6vw,18px)] leading-[1.7] text-dim">
+          <p className="initial mt-8 mb-0 max-w-[560px] text-[clamp(16px,1.6vw,18px)] leading-[1.7] text-dim">
             Every statue on the site, in one room. They&apos;re real 3D scans of
             classical sculpture, turned into etched marble tiles and lit live in
             your browser. Bring your pointer close to move the light, and click to
