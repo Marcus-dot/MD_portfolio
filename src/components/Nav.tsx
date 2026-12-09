@@ -8,6 +8,7 @@ import PaletteTrigger from "./PaletteTrigger";
 import MarginaliaToggle from "./marginalia/MarginaliaToggle";
 
 const LINKS = ["Work", "Skills", "Method", "Contact"];
+const ROMAN = ["I", "II", "III", "IV"];
 // the other rooms, for the phone directory
 const PAGES = [
   { href: "/cv", label: "CV" },
@@ -124,7 +125,7 @@ export default function Nav() {
                 aria-current={on ? "location" : undefined}
                 className={`${item} ${on ? "text-text" : "text-dim hover:text-text"}`}
               >
-                <span className={`mr-1.5 ${on ? "text-accent" : "text-faint"}`}>0{i + 1}</span>
+                <span className={`mr-1.5 ${on ? "text-accent" : "text-faint"}`}>{ROMAN[i]}</span>
                 {n}
               </a>
             );
@@ -182,7 +183,7 @@ export default function Nav() {
                   aria-current={on ? "location" : undefined}
                   className={`flex items-baseline gap-3 border-b border-line py-3 text-[17px] font-semibold tracking-[-0.02em] no-underline ${on ? "text-text" : "text-dim"}`}
                 >
-                  <span className={`font-mono text-[11px] font-normal ${on ? "text-accent" : "text-faint"}`}>0{i + 1}</span>
+                  <span className={`font-mono text-[11px] font-normal ${on ? "text-accent" : "text-faint"}`}>{ROMAN[i]}</span>
                   {n}
                   {on && <span className="ml-auto font-mono text-[10px] font-normal tracking-[0.14em] text-accent">YOU ARE HERE</span>}
                 </a>

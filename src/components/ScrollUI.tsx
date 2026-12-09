@@ -4,6 +4,8 @@ import { useState } from "react";
 import { motion, useMotionValue, useMotionValueEvent, useScroll, useSpring } from "framer-motion";
 
 const SECTIONS = ["hero", "work", "skills", "method", "contact"];
+// the rooms in Roman numerals, like the nav; the hero has none
+const LABELS = ["·", "I", "II", "III", "IV"];
 const STEP = 36; // px between room numerals on the ruler
 const TICKS = 5; // ticks per room, the first one long
 
@@ -63,7 +65,7 @@ export default function ScrollUI() {
             }`}
             style={{ top: i * STEP }}
           >
-            0{i}
+            {LABELS[i]}
             <span className="sr-only"> {id}</span>
           </a>
         );

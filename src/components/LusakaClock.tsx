@@ -22,15 +22,16 @@ function useLusakaTime() {
 }
 
 /* "display": the hero's large serif clock - hours and minutes set big,
-   seconds ticking small beside them. Placeholder dashes hold the width
-   until the client clock mounts, so nothing shifts. */
+   seconds ticking small beside them. Invisible placeholder digits hold
+   the width until the client clock mounts, so nothing shifts. */
 export default function LusakaClock({ size = "small" }: { size?: "small" | "display" }) {
   const t = useLusakaTime();
 
   if (size === "display") {
-    const [hh = "--", mm = "--", ss = "--"] = t ? t.split(":") : [];
+    // placeholder digits, invisible, so the width never changes when the time arrives
+    const [hh = "00", mm = "00", ss = "00"] = t ? t.split(":") : [];
     return (
-      <span className="flex items-start gap-2" aria-label={t ? `Lusaka time ${hh}:${mm}` : undefined}>
+      <span className={`flex items-start gap-2 transition-opacity duration-500 ${t ? "" : "opacity-0"}`} aria-label={t ? `Lusaka time ${hh}:${mm}` : undefined}>
         <span className="font-serif text-[clamp(44px,5.4vw,72px)] leading-[0.9] italic tabular-nums">
           {hh}
           <span className="text-faint">:</span>

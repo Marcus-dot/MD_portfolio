@@ -16,15 +16,19 @@ import StatueCanvas from "../statue/StatueCanvas";
  * Reduced motion gets the end state as a plain full-screen panel.
  */
 export default function ChapterOpener({
+  id,
   numeral,
   word,
   line,
   statue,
+  length = "220vh",
 }: {
+  id?: string;
   numeral: string;
   word: string;
   line: string;
   statue: Statue;
+  length?: string;
 }) {
   const ref = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
@@ -39,7 +43,14 @@ export default function ChapterOpener({
   const progress = useTransform(p, [0, 1], ["0%", "100%"]);
 
   return (
-    <section ref={ref} className={`relative ${reduce ? "h-dvh" : "h-[260vh]"}`} aria-label={`Room ${numeral}, ${word}`}>
+    <section
+      ref={ref}
+      id={id}
+      aria-label={`Room ${numeral}, ${word}`}
+      data-anno="<ChapterOpener> · a sticky stage; scroll moves the word and the statue"
+      className="relative print:hidden"
+      style={{ height: reduce ? "100dvh" : length }}
+    >
       <div className="sticky top-0 flex h-dvh items-center overflow-hidden">
         {/* the statue, stepping forward as you scroll */}
         <motion.div
