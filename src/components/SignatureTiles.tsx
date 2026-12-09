@@ -100,5 +100,7 @@ export default function SignatureTiles({
 
   useMotionValueEvent(progress, "change", (p) => drawRef.current?.(reduce ? 1 : p));
 
-  return <canvas ref={canvasRef} className="block" />;
+  // max-w-full: before the script sizes it, a canvas is 300px wide by default,
+  // which overhangs narrow phones and makes the page zoom out while it loads
+  return <canvas ref={canvasRef} className="block max-w-full" />;
 }

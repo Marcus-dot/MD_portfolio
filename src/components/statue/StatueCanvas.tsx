@@ -272,7 +272,9 @@ export default function StatueCanvas({
 
   return (
     <div ref={wrapRef} className={className} data-cursor="CHIP">
-      <canvas ref={canvasRef} role="img" aria-label={label} className="block touch-manipulation" />
+      {/* max-w-full: until layout() sizes it the canvas is 300px wide by default,
+          which overhangs narrow phones and zooms the page out while it loads */}
+      <canvas ref={canvasRef} role="img" aria-label={label} className="block max-w-full touch-manipulation" />
     </div>
   );
 }
