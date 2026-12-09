@@ -7,7 +7,7 @@ import Flagship from "@/components/Flagship";
 import Footer from "@/components/Footer";
 import LoaderDrawing from "@/components/LoaderDrawing";
 import ChapterOpener from "@/components/chapters/ChapterOpener";
-import ChiselEdge from "@/components/chapters/ChiselEdge";
+import PaperEdge from "@/components/chapters/PaperEdge";
 import InkDraw from "@/components/chapters/InkDraw";
 import { STATUES } from "@/content/statues";
 import { PRINCIPLES } from "@/content/principles";
@@ -53,8 +53,8 @@ export default function ChaptersLab() {
         <Flagship />
       </section>
 
-      {/* the dark breaks into paper */}
-      <ChiselEdge from={DARK} to={PAPER} seed={11} />
+      {/* the paper sheet rises over the dark */}
+      <PaperEdge from={DARK} to={PAPER} seed={1} />
 
       {/* CHAPTER III: Method, on paper, Marcus in ink */}
       <section className="paper relative overflow-hidden px-page pt-[clamp(40px,8vh,100px)] pb-[clamp(90px,14vh,160px)]">
@@ -91,8 +91,8 @@ export default function ChaptersLab() {
         </ol>
       </section>
 
-      {/* and back to stone */}
-      <ChiselEdge from={PAPER} to="#283526" seed={23} />
+      {/* and the moss-green footer rises over the paper */}
+      <PaperEdge from={PAPER} to="#283526" seed={4} />
       <Footer />
     </div>
   );
