@@ -649,3 +649,37 @@ html.lenis body {
 .lenis.lenis-stopped {
   overflow: hidden;
 }
+
+/* Chapters (lab): a paper room inside the dark site. The tokens are redefined
+   on the room, so every component inside reads as ink on paper. */
+.paper {
+  --bg: #ebe6d8;
+  --surface: #e3ddcc;
+  --text: #17190f;
+  --dim: #454a3e;
+  --faint: #5b6052;
+  --accent: #356024;
+  --border: rgba(23, 25, 15, 0.14);
+  --border-hover: rgba(53, 96, 36, 0.45);
+  background: var(--bg);
+  color: var(--text);
+}
+/* the ink drawing: hidden strokes until .on, then drawn in order (--at) */
+.ink {
+  --loader-dur: 2.6s;
+}
+.ink svg path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.ink.on svg path {
+  animation: pen calc(var(--loader-dur) * 0.3) cubic-bezier(0.45, 0.05, 0.4, 1) calc(var(--at, 0) * var(--loader-dur) * 0.68) forwards;
+}
+.ink .leaf {
+  fill: var(--bg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ink svg path {
+    stroke-dashoffset: 0;
+  }
+}

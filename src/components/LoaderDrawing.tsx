@@ -7,13 +7,17 @@ import DRAWING from "./loader-bust.json";
    the loader's sitting (--at); globals.css turns it into a delay. */
 const at = (v: number) => ({ "--at": v.toFixed(3) }) as CSSProperties;
 
-export default function LoaderDrawing() {
+export default function LoaderDrawing({
+  className = "loader-drawing h-auto w-[min(340px,62vw)] max-h-[44vh]",
+}: {
+  className?: string;
+}) {
   const bust = DRAWING.bust;
   const laurel = DRAWING.laurel;
   return (
     <svg
       viewBox="-40 -90 1080 1100"
-      className="loader-drawing h-auto w-[min(340px,62vw)] max-h-[44vh]"
+      className={className}
       fill="none"
       strokeLinecap="round"
       strokeLinejoin="round"
